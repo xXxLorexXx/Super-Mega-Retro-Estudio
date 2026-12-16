@@ -1,0 +1,234 @@
+SUPER MEGA RETRO ESTUDIO
+========================
+
+Convierte una ROM o una imagen de disco en un .exe de Windows que abre el juego
+directamente, con el emulador ya configurado.
+
+
+NOVEDADES RESPECTO A MEGA RETRO ESTUDIO
+---------------------------------------
+- Compresión máxima (opcional): intenta que el juego quepa en un solo .exe.
+- Aviso claro cuando el juego no cabe en un .exe y se crea la carpeta de datos.
+- Cálculo del tamaño final antes de crear (opcional).
+- Pestaña "Mandos": configura tu mando para cada emulador, viendo en pantalla
+  qué botón pulsas. Jugador 1, 2 o más.
+- Select + Start (mantenidos 1 segundo) cierra el juego en todos los emuladores.
+- PlayStation 3 (RPCS3, con el firmware oficial de Sony ya instalado) y
+  Xbox 360 (Xenia Canary).
+
+
+CREAR UN JUEGO
+--------------
+1. Abre "Super Mega Retro Estudio.exe".
+2. Pestaña "Crear juego" > "Elegir..." y selecciona la ROM, la ISO o un .zip/.7z/.rar.
+   El programa detecta el sistema, la región y el código del juego.
+3. Pulsa "Crear EXE". Ya está.
+
+Todo lo demás es opcional:
+- Región: "Automática" elige la mejor versión (Europa si el juego la tiene).
+  También puedes elegir Japón, EE. UU. o Europa a mano.
+- Emulador: el primero de la lista es el recomendado. En Mega Drive, Mega CD,
+  32X, Master System y Game Gear puedes elegir Kega Fusion (los .exe ocupan
+  muchísimo menos).
+- Compatibilidad: déjalo en "Automático".
+- Formato: "Todo en un .exe" o ".exe + carpeta de datos".
+- Compresión:
+    Normal: rápida. Si el juego pasa de 3,5 GB, va en una carpeta de datos
+      junto al .exe (Windows no puede abrir un .exe de 4 GB o más). El
+      programa te avisa con una ventana cuando ocurre.
+    Máxima (LZMA): mucho más lenta (un juego de 3-4 GB puede tardar más de
+      20 minutos), pero comprime bastante más y así muchos juegos grandes
+      caben en un solo .exe. Si aun así no cabe, va en la carpeta de datos
+      (y también te avisa).
+      Ejemplo: Uncharted (PS Vita) ocupa 3,8 GB y queda en un .exe de 2,6 GB.
+      La primera vez que abres un juego comprimido así tarda un poco más en
+      prepararse.
+- "Avisar del tamaño final": antes de crear, comprime unas muestras, te dice
+  cuánto ocupará y si cabe en un .exe, y te pregunta si seguir. Tarda un poco.
+
+
+LA PRUEBA AUTOMÁTICA
+--------------------
+Al terminar de crear el .exe, el programa lo abre él solo durante unos segundos:
+- Comprueba que el emulador no se cierra con un error.
+- Hace capturas de la ventana para comprobar que el juego se ve (no se queda en negro).
+- Si falla, prueba el siguiente ajuste de compatibilidad y guarda dentro del
+  .exe el que funciona.
+Con "Ver captura de la prueba" ves cómo se veía el juego durante la prueba.
+
+Además, si un juego falla mientras juegas, el propio .exe te ofrece probar con
+ajustes más seguros y recuerda el que funcione.
+
+Los ajustes conocidos para juegos concretos están en datos\ajustes_juegos.json.
+
+
+AL JUGAR
+--------
+- Primera vez que abres un .exe: se prepara (unos segundos). Después arranca al momento.
+- Mantén pulsada la tecla Mayús al abrir el .exe para ver sus opciones
+  (ajuste de compatibilidad, pantalla completa, carpeta de partidas).
+- Partidas guardadas: en la carpeta "Partidas guardadas" junto al .exe.
+  Si mueves el .exe a otro disco, llévate también esa carpeta.
+- Para salir, en cualquier emulador: mantén pulsados Select (Back) y Start del
+  mando durante 1 segundo. También sirve lo de cada emulador:
+    RetroArch (Mega Drive, Saturn, recreativas FBNeo, NES, SNES, Game Boy,
+    Atari, N64...): Esc.
+    Flycast (Dreamcast, Naomi, Atomiswave): Tab abre su menú.
+    Kega Fusion: Esc sale de pantalla completa; luego cierra la ventana.
+    DuckStation (PS1) y PCSX2 (PS2): Esc o el botón central del mando abre el
+    menú; elige Salir.
+    PPSSPP (PSP), Dolphin (GameCube/Wii), MAME, Model 2, Supermodel: Esc.
+    BigPEmu (Jaguar): Esc abre su menú; elige salir.
+    Vita3K (PS Vita): Esc o Alt+F4.
+    Azahar (3DS), melonDS (DS), Eden (Switch): F11 quita la pantalla completa;
+    después cierra la ventana.
+    Cemu (Wii U), xemu (Xbox), ares (N64), RPCS3 (PS3), Xenia (Xbox 360): Alt+F4.
+
+
+MANDOS (pestaña "Mandos")
+-------------------------
+1. Conecta el mando (tipo Xbox, PlayStation o compatible).
+2. Elige el emulador y el jugador (1, 2...).
+3. En la lista, haz doble clic en un botón de la consola (o selecciónalo y
+   pulsa Intro) y después pulsa en el mando el botón que quieras para él. El
+   dibujo del mando muestra en directo lo que pulsas. Si no tienes el mando a
+   mano, también puedes hacer clic en el botón del dibujo.
+4. Pulsa "Guardar". Se aplica a los juegos que crees a partir de ahora con ese
+   emulador. "Restablecer" vuelve a la asignación normal; "Quitar perfil"
+   borra tu configuración.
+
+Se puede configurar en casi todos los emuladores: RetroArch (Mega Drive,
+Saturn, NES, SNES, Game Boy, Atari, N64, recreativas FBNeo...), DuckStation
+(PS1), PCSX2 (PS2), PPSSPP (PSP), Dolphin (GameCube y Wii), Cemu (Wii U),
+Azahar (3DS), Eden (Switch), Vita3K (PS Vita), melonDS (DS), RPCS3 (PS3),
+Flycast (Dreamcast/Naomi), Kega Fusion, MAME, Supermodel (Model 3), xemu
+(Xbox), Xenia (Xbox 360), BigPEmu (Jaguar) y ares (N64).
+
+Sin perfil, todos reconocen solos un mando tipo Xbox 360 (y el teclado),
+incluido Wii U (Cemu), Switch (Eden), 3DS (Azahar), Kega, MAME y Model 2/3.
+
+Además, una vez creado el .exe de cualquier juego, puedes mantener pulsada
+la tecla Mayús al abrirlo y pulsar "Configurar mando..." para editar los
+botones de ese juego concreto sin volver a crear el .exe.
+
+PS2: la BIOS europea viene en alemán; cámbialo una vez en
+Systemkonfiguration > Sprache.
+
+
+BIOS
+----
+Están en la carpeta "bios". La pestaña "BIOS" muestra cuáles hay y cuáles
+faltan, y permite importar más.
+
+
+SWITCH
+------
+La pestaña "Switch" guarda prod.keys, title.keys y el firmware, y permite
+actualizarlos cuando un juego pida un firmware más nuevo. Cada juego de Switch
+lleva dentro las claves y el firmware que había al crearlo.
+
+
+SISTEMAS Y EMULADORES
+---------------------
+Sega:      SG-1000/Mark I-II, SC-3000, Mark III/Master System, Game Gear,
+           Mega Drive, Mega CD, 32X, Mega CD 32X, Pico (Genesis Plus GX,
+           PicoDrive, Kega Fusion), Saturn (Beetle Saturn), Dreamcast
+           (Flycast).
+Arcade:    Sega System 1-32, X/Y, Capcom, Namco... (FinalBurn Neo, MAME),
+           Model 1, ST-V, Hikaru (MAME), Model 2 (Model 2 Emulator 1.1a),
+           Model 3 (Supermodel), Naomi, Naomi 2, Atomiswave (Flycast),
+           Neo Geo y Neo Geo CD (FinalBurn Neo), cualquier otra (MAME).
+Atari:     2600 (Stella), 5200 (a5200), 7800 (ProSystem), Lynx (Handy),
+           Jaguar y Jaguar CD (BigPEmu; Virtual Jaguar como alternativa).
+Nintendo:  NES/FDS (Mesen), SNES (Snes9x, bsnes), Game Boy/Color/Advance
+           (mGBA, SameBoy), Game & Watch (MAME), N64 (Mupen64Plus-Next,
+           ares), DS (melonDS), 3DS (Azahar), GameCube y Wii (Dolphin),
+           Wii U (Cemu), Switch (Eden).
+Sony:      PlayStation (DuckStation), PlayStation 2 (PCSX2), PSP (PPSSPP),
+           PS Vita (Vita3K), PlayStation 3 (RPCS3).
+Microsoft: Xbox (xemu), Xbox 360 (Xenia Canary).
+
+Pendientes:
+- Paprium: el emulador que lo soporta (Genesis Plus EX) lo bloqueó Windows
+  Defender como posible troyano, así que no se ha incluido.
+
+
+DISCOS CON VARIAS PISTAS (.cue)
+-------------------------------
+Elige el .cue (o cualquiera de sus pistas .bin: el programa busca su .cue).
+Se incluyen todas las pistas de datos y de música (bin, wav, mp3, ogg, flac).
+
+
+PS VITA
+-------
+- Elige el .vpk, un .zip con la carpeta del juego, o el eboot.bin de una
+  carpeta ya volcada (NoNpDrm/Vitamin). El programa lee el TITLE_ID del juego
+  (sce_sys\param.sfo) y lo deja instalado dentro del .exe.
+- Las BIOS son el firmware oficial de Sony (bios\PS Vita), más una copia ya
+  instalada (bios\PS Vita\instalado) que va dentro de cada juego.
+- También admite los .pkg de la tienda (o un .zip que solo lleve el .pkg).
+  Van cifrados, así que hace falta su licencia: aparece la fila
+  "Licencia PS Vita" para pegar el código zRIF del juego o elegir su archivo
+  de licencia (.rif o work.bin, de tu consola). Si la licencia está junto al
+  .pkg (CONTENT_ID.rif, work.bin o zrif.txt) se usa sola.
+- Carpeta de licencias: deja los work.bin / .rif de todos tus juegos en
+  licencias\PS Vita (botón "Licencias de PS Vita" en la pestaña BIOS).
+  Pueden llamarse igual: el programa reconoce cuál es de cada juego.
+- Al crear el .exe, Vita3K instala y descifra el juego (puede tardar unos
+  minutos) y el .exe lleva el juego ya instalado.
+
+
+PLAYSTATION 3 (RPCS3)
+---------------------
+- Firmware: el oficial de Sony (4.93), descargado de playstation.com, en
+  bios\PS3\PS3UPDAT.PUP, y ya instalado en bios\PS3\instalado.
+- Puedes elegir:
+    Un juego de disco en carpeta: el EBOOT.BIN de PS3_GAME\USRDIR, el
+      PS3_DISC.SFB o el PARAM.SFO de PS3_GAME.
+    Una .iso de PS3 (si está cifrada, deja su clave .dkey o .key con el mismo
+      nombre junto a la .iso).
+    Un juego de la tienda ya instalado (carpeta tipo NPUB30024 con PARAM.SFO
+      y USRDIR): elige su PARAM.SFO o su EBOOT.BIN.
+    Un .pkg de la tienda: al crear el .exe, RPCS3 lo instala (puede tardar
+      unos minutos) y el .exe lleva el juego ya instalado.
+- Licencias (.rap): los juegos de la tienda necesitan la licencia de tu
+  cuenta o consola, un archivo CONTENT_ID.rap
+  (p. ej. UP0001-NPUB30024_00-0000000000000000.rap). Déjala junto al juego o
+  en licencias\PS3 (botón "Licencias de PS3" en la pestaña BIOS) y se incluye
+  sola. Los juegos de disco no la necesitan.
+- La primera vez que abres un juego de PS3, RPCS3 tarda varios minutos en
+  prepararlo (compila los módulos del juego y los "shaders"). Las siguientes
+  veces arranca mucho más rápido.
+- RPCS3 pide un ordenador potente: en portátiles con gráfica modesta muchos
+  juegos irán lentos.
+
+
+XBOX 360 (Xenia Canary)
+-----------------------
+- No necesita BIOS.
+- Puedes elegir: una .iso de Xbox 360, el default.xex de un juego extraído
+  (se lleva la carpeta entera) o un contenedor de Xbox Live Arcade / Games on
+  Demand (archivo sin extensión: en el diálogo elige "Todos los archivos").
+- Las partidas se guardan directamente en "Partidas guardadas\content".
+- Xenia sigue en desarrollo: algunos juegos todavía no funcionan o tienen
+  fallos gráficos. Si un juego falla, prueba el ajuste "Vulkan" (tecla Mayús
+  al abrir el .exe).
+
+
+NOTAS
+-----
+- Model 2 necesita d3dx9_42.dll (DirectX 9 de Microsoft); ya va incluida.
+- Xbox: el disco duro de la consola se guarda con las partidas del juego.
+- Los juegos de 3DS tienen que estar descifrados.
+
+
+CARPETAS
+--------
+bios\              tus BIOS, claves y firmware
+emuladores\        emuladores incluidos
+licencias\         licencias de tus juegos (PS Vita y PS3)
+herramientas\      7-Zip (para la compresión máxima)
+datos\             ajustes por juego, preferencias y perfiles de mando
+Juegos creados\    donde se guardan los .exe (se puede cambiar)
+recursos\          lanzador que va dentro de cada .exe
+codigo\            código fuente; compilar.ps1 vuelve a generar los .exe del programa
