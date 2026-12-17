@@ -2,7 +2,7 @@
 
 [Español](#español) · [English](#english) · [Français](#français) · [Português](#português) · [Italiano](#italiano) · [日本語](#日本語) · [简体中文](#简体中文) · [Deutsch](#deutsch)
 
-[Descarga para Windows con emuladores y BIOS / Windows download with emulators and BIOS](https://github.com/xXxLorexXx/Super-Mega-Retro-Estudio/releases/latest)
+[Descarga para Windows con emuladores / Windows download with emulators](https://github.com/xXxLorexXx/Super-Mega-Retro-Estudio/releases/latest)
 
 ## Español
 
