@@ -2,6 +2,8 @@
 
 [Español](#español) · [English](#english) · [Français](#français) · [Português](#português) · [Italiano](#italiano) · [日本語](#日本語) · [简体中文](#简体中文) · [Deutsch](#deutsch)
 
+[Descarga para Windows con emuladores y BIOS / Windows download with emulators and BIOS](https://github.com/xXxLorexXx/Super-Mega-Retro-Estudio/releases/latest)
+
 ## Español
 
 Convierte tus ROM e imágenes de disco en ejecutables de Windows con el emulador configurado.
